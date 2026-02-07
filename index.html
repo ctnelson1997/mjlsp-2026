@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>MJLSP 2026 — Demo</title>
+		<meta name="description" content="Small todo/notes demo built with plain HTML/CSS/JS" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="app" role="application">
+			<header>
+				<h1>MJLSP — Notes</h1>
+				<p style="margin:6px 0 0;color:var(--muted);font-size:13px">A tiny demo: add items, mark done, delete. Saved to localStorage.</p>
+			</header>
+
+			<section class="controls" aria-label="controls">
+				<input id="item-input" placeholder="What do you want to remember?" aria-label="New item text" />
+				<button id="add-btn">Add</button>
+				<button id="clear-btn" class="secondary">Clear</button>
+			</section>
+
+			<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+				<label style="display:flex;align-items:center;gap:8px;color:var(--muted)">
+					<input id="show-completed" type="checkbox" />
+					<span>Show completed</span>
+				</label>
+				<div style="color:var(--muted);font-size:13px">Items: <span id="count">0</span></div>
+			</div>
+
+			<ul id="items" class="items" aria-live="polite"></ul>
+
+			<footer>
+				Built with plain HTML, CSS, and JS. Open this file in a browser to run.
+			</footer>
+		</div>
+
+		<script src="app.js" defer></script>
+	</body>
+</html>
